@@ -1,181 +1,84 @@
-# Joshua Chikasha | Software Engineer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=3500&pause=700&color=0066FF&vCenter=true&width=520&lines=%24+./welcome.sh;HELLO+WORLD+%F0%9F%8C%8E;I'M+JOSHUA+CHIKASHA;FULL-STACK+%26+SYSTEMS+DEV;%5B%3A%3A+BUILDING+THE+FUTURE+%3A%3A%5D)](https://git.io/typing-svg)
 
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Backend+%26+Systems+Developer;Cloud+%26+AWS+Solutions;AI+%26+Automation+Engineer;Building+Scalable+Digital+Solutions" alt="Typing SVG" />
+🔭 Currently building scalable web applications, backend services, REST APIs, AI-powered applications, and cloud-based systems using AWS.
+🌱 Exploring AI agent development, LLM integrations, serverless architecture, cloud infrastructure, and advanced software engineering practices.
+👯 Open to collaborating on Full-Stack Development, Backend Engineering, AI Automation, API Integrations, and Cloud Engineering projects.
+💬 Ask me about Full-Stack Development, JavaScript, TypeScript, Python, Node.js, React, AWS, REST APIs, Database Architecture, AI Agents, and System Integration.
+⚙️ Experienced in developing web and mobile applications, backend systems, AI chatbots, business automation workflows, third-party integrations, and deploying applications to AWS.
+📫 Reach me at: [millboylebohang@gmail.com](mailto:millboylebohang@gmail.com)
 
-**Building software. Engineering systems. Automating possibilities.**
 
-[Portfolio](http://joshua-chikasha.me) · [LinkedIn](https://www.linkedin.com/in/joshua-chikasha/) · [Email](mailto:millboylebohang@gmail.com)
 
-</div>
+# 💻 Tech Stack & Technologies
 
----
-
-## 👨‍💻 About Me
-
-I'm a Software Engineer passionate about designing, developing and maintaining scalable software solutions.
-
-Currently working as a **Software Engineer at Latita Africa**, where I contribute to the development and management of digital platforms, backend infrastructure, cloud-based systems and AI-powered solutions.
-
-My experience covers the full software development lifecycle, from understanding business requirements and designing system architectures to development, deployment, integration and ongoing maintenance.
-
-I enjoy solving complex technical problems and transforming business requirements into practical, reliable technology solutions.
-
-- 🔭 **Currently working on:** Full-stack applications, backend services, AWS infrastructure and AI automation.
-- 🏢 **Professional experience:** Software Engineer at Latita Africa.
-- ☁️ **Cloud:** AWS architecture, serverless applications and deployment.
-- 🤖 **Exploring:** AI agents, intelligent automation and voice-enabled applications.
-- 🌱 **Continuous learning:** Software architecture, system design, security and cloud engineering.
-- 🤝 **Open to:** Interesting software engineering and technology collaborations.
-
----
-
-## 🛠️ Technical Expertise
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### Backend & API Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
-### Mobile Development
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+### Databases & Storage
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Amazon DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 
-### Databases & Data Management
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-
-### Cloud, Infrastructure & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
-![Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+### Cloud, DevOps & Deployment
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F00?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### AI, Automation & Integrations
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/AI_Development-3776AB?style=flat-square&logo=python&logoColor=white)
-![Zoho](https://img.shields.io/badge/Zoho-C8202B?style=flat-square&logo=zoho&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Zoho](https://img.shields.io/badge/Zoho-C8202B?style=for-the-badge&logo=zoho&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
+![Vapi](https://img.shields.io/badge/Vapi-111111?style=for-the-badge)
+![REST Integrations](https://img.shields.io/badge/API_Integrations-005571?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLM_Applications-8A2BE2?style=for-the-badge)
 
-Areas of interest and experience:
-- AI-powered applications and conversational agents.
-- Voice AI and automated customer interactions.
-- Business process automation and CRM integrations.
-- API integrations and third-party services.
-- Backend architecture and serverless solutions.
+### Mobile Development
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
----
 
-## 🚀 What I Build
 
-| Area | Focus |
-|---|---|
-| Full-Stack Development | Responsive web applications and business platforms |
-| Backend Engineering | APIs, authentication, business logic and database systems |
-| Cloud Engineering | AWS infrastructure, serverless services and deployments |
-| Mobile Development | Cross-platform applications using React Native and Expo |
-| AI Engineering | AI assistants, chatbots and intelligent automation |
-| Systems Integration | Connecting applications, services and business platforms |
-| Software Maintenance | Performance optimisation, security and system reliability |
 
----
+## 🚀 GitHub Stats
+![](https://github-readme-stats.vercel.app/api?username=Lebohang1821&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=lebohang1821&theme=radical&hide_border=false)<br/>
 
-## 💼 Professional Experience
+## ✍️Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-**Software Engineer — Latita Africa**
 
-- Developing and maintaining business websites and digital platforms.
-- Building backend services, REST APIs and database-driven applications.
-- Developing administrative systems and internal business tools.
-- Implementing AWS-based infrastructure and application deployments.
-- Exploring and integrating AI agents, chatbots and automation workflows.
-- Managing system integrations, troubleshooting and performance improvements.
-- Translating business requirements into practical software solutions.
+## 🌐 Lets Connect
 
-**Full-Stack Software Development — Independent Projects**
-
-- Designing and developing web and mobile applications.
-- Building backend systems and API integrations.
-- Working with relational and NoSQL databases.
-- Developing solutions using modern JavaScript and Python technologies.
-
----
-
-## 🎓 Education & Professional Development
-
-**ALX Africa — Software Engineering**
-
-Advanced Certificate in Software Engineering  
-Completed: 2024
-
-Additional professional learning:
-- AI and Artificial Intelligence.
-- Cybersecurity.
-- AWS Cloud Practitioner Essentials.
-- ALX AI Career Essentials (AiCE).
-- Digital Marketing.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lebohang1821&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lebohang1821&layout=compact&hide_border=true&theme=transparent&langs_count=8" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Lebohang1821&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lebohang1821&theme=github-compact&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-I'm always interested in connecting with developers, engineers and people building meaningful technology.
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](http://joshua-chikasha.me)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-chikasha/)
-
-[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:millboylebohang@gmail.com)
-
-**"Turning ideas into functional, scalable and impactful software."**
-
-</div>
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/1821beats_rsa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/joshua-chikasha/)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-blue)](https://twitter.com/Lebohang1821)
