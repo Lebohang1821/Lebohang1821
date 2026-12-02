@@ -33,9 +33,22 @@ https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&
 
 
 
-## 🚀 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Lebohang1821&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=lebohang1821&theme=radical&hide_border=false)<br/>
+
+## 🚀 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lebohang1821&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lebohang1821&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Lebohang1821&theme=tokyonight&hide_border=true" height="180" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Lebohang1821&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
+</p>
+
 
 ## ✍️Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
