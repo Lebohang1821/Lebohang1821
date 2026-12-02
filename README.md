@@ -1,26 +1,181 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=3500&pause=700&color=0066FF&vCenter=true&width=520&lines=%24+./welcome.sh;HELLO+WORLD+%F0%9F%8C%8E;I'M+JOSHUA+CHIKASHA;FULL-STACK+%26+SYSTEMS+DEV;%5B%3A%3A+BUILDING+THE+FUTURE+%3A%3A%5D)](https://git.io/typing-svg)
+# Joshua Chikasha | Software Engineer
 
-🔭 I’m currently working on building APIs and backend services.  
-🌱 I’m currently learning advanced software engineering concepts.  
-👯 I’m looking to collaborate on JavaScript, Node.js, API development, C programming, and Python projects.  
-💬 Ask me about coding, debugging, or optimizing backend systems.  
-📫 How to reach me: [millboylebohang@gmail.com](mailto:millboylebohang@gmail.com)  
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Backend+%26+Systems+Developer;Cloud+%26+AWS+Solutions;AI+%26+Automation+Engineer;Building+Scalable+Digital+Solutions" alt="Typing SVG" />
 
-# 💻Tech Stack
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+**Building software. Engineering systems. Automating possibilities.**
 
+[Portfolio](http://joshua-chikasha.me) · [LinkedIn](https://www.linkedin.com/in/joshua-chikasha/) · [Email](mailto:millboylebohang@gmail.com)
 
+</div>
 
-## 🚀 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Lebohang1821&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=lebohang1821&theme=radical&hide_border=false)<br/>
+---
 
-## ✍️Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 👨‍💻 About Me
 
+I'm a Software Engineer passionate about designing, developing and maintaining scalable software solutions.
 
-## 🌐 Lets Connect
+Currently working as a **Software Engineer at Latita Africa**, where I contribute to the development and management of digital platforms, backend infrastructure, cloud-based systems and AI-powered solutions.
 
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/1821beats_rsa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/joshua-chikasha/)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-blue)](https://twitter.com/Lebohang1821)
+My experience covers the full software development lifecycle, from understanding business requirements and designing system architectures to development, deployment, integration and ongoing maintenance.
+
+I enjoy solving complex technical problems and transforming business requirements into practical, reliable technology solutions.
+
+- 🔭 **Currently working on:** Full-stack applications, backend services, AWS infrastructure and AI automation.
+- 🏢 **Professional experience:** Software Engineer at Latita Africa.
+- ☁️ **Cloud:** AWS architecture, serverless applications and deployment.
+- 🤖 **Exploring:** AI agents, intelligent automation and voice-enabled applications.
+- 🌱 **Continuous learning:** Software architecture, system design, security and cloud engineering.
+- 🤝 **Open to:** Interesting software engineering and technology collaborations.
+
+---
+
+## 🛠️ Technical Expertise
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+
+### Backend & API Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+
+### Mobile Development
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+### Databases & Data Management
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+
+### Cloud, Infrastructure & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
+![Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### AI, Automation & Integrations
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/AI_Development-3776AB?style=flat-square&logo=python&logoColor=white)
+![Zoho](https://img.shields.io/badge/Zoho-C8202B?style=flat-square&logo=zoho&logoColor=white)
+
+Areas of interest and experience:
+- AI-powered applications and conversational agents.
+- Voice AI and automated customer interactions.
+- Business process automation and CRM integrations.
+- API integrations and third-party services.
+- Backend architecture and serverless solutions.
+
+---
+
+## 🚀 What I Build
+
+| Area | Focus |
+|---|---|
+| Full-Stack Development | Responsive web applications and business platforms |
+| Backend Engineering | APIs, authentication, business logic and database systems |
+| Cloud Engineering | AWS infrastructure, serverless services and deployments |
+| Mobile Development | Cross-platform applications using React Native and Expo |
+| AI Engineering | AI assistants, chatbots and intelligent automation |
+| Systems Integration | Connecting applications, services and business platforms |
+| Software Maintenance | Performance optimisation, security and system reliability |
+
+---
+
+## 💼 Professional Experience
+
+**Software Engineer — Latita Africa**
+
+- Developing and maintaining business websites and digital platforms.
+- Building backend services, REST APIs and database-driven applications.
+- Developing administrative systems and internal business tools.
+- Implementing AWS-based infrastructure and application deployments.
+- Exploring and integrating AI agents, chatbots and automation workflows.
+- Managing system integrations, troubleshooting and performance improvements.
+- Translating business requirements into practical software solutions.
+
+**Full-Stack Software Development — Independent Projects**
+
+- Designing and developing web and mobile applications.
+- Building backend systems and API integrations.
+- Working with relational and NoSQL databases.
+- Developing solutions using modern JavaScript and Python technologies.
+
+---
+
+## 🎓 Education & Professional Development
+
+**ALX Africa — Software Engineering**
+
+Advanced Certificate in Software Engineering  
+Completed: 2024
+
+Additional professional learning:
+- AI and Artificial Intelligence.
+- Cybersecurity.
+- AWS Cloud Practitioner Essentials.
+- ALX AI Career Essentials (AiCE).
+- Digital Marketing.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lebohang1821&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lebohang1821&layout=compact&hide_border=true&theme=transparent&langs_count=8" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Lebohang1821&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lebohang1821&theme=github-compact&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with developers, engineers and people building meaningful technology.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](http://joshua-chikasha.me)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-chikasha/)
+
+[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:millboylebohang@gmail.com)
+
+**"Turning ideas into functional, scalable and impactful software."**
+
+</div>
